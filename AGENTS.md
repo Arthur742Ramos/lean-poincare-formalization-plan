@@ -80,6 +80,11 @@
 
 ## Proof and workspace discipline
 
+- Use [lean-theorem-audit](.agents/skills/lean-theorem-audit/SKILL.md) for new or
+  materially changed Lean theorem statements, headline claims backed by Lean, and
+  reviews of formal theorem correctness.
+  Apply the existing Palomar, Comparator, provenance, and renderer gates.
+
 - Do not call a candidate submission-ready on mechanical checks alone.
   Establish a substantive mathematical research-interest case from primary
   literature and the exact selected theorem, not code volume or proof effort.
